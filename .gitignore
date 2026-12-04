@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.log
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Preserve working frontend
+!/frontend/dist/
+!/frontend/dist/**
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Private data and generated files
+uploads/
+datasets/*
+!datasets/.gitkeep
+/models/*
+!/models/.gitkeep
+logs/
+vector_store/data/
+*.pkl
+*.index
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.backup
+*-backup
+*.bak
+*.zip
+*.tar.gz
+*.7z
+
+# Temporary development scripts
+patch_*.py
+frontend_inspection.txt
+requirements-current.txt
+migrate_rag_storage.py
+validate_rag_storage.py
